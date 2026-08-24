@@ -1,0 +1,151 @@
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    Arial,
+    sans-serif;
+  background: #f4f5f7;
+  color: #171717;
+}
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.tarjeta {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 16px;
+  padding: 42px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+.encabezado {
+  margin-bottom: 32px;
+}
+
+.etiqueta {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #555555;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.encabezado p {
+  margin: 0;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.campo label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.campo input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.campo input:focus {
+  border-color: #222222;
+}
+
+button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #171717;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333333;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.resultado {
+  margin-top: 28px;
+  padding: 20px;
+  border-left: 4px solid #171717;
+  background: #f5f5f5;
+  border-radius: 6px;
+}
+
+.resultado span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.resultado p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.error {
+  margin-top: 28px;
+  padding: 16px;
+  background: #f5f5f5;
+  border: 1px solid #bbbbbb;
+  border-radius: 6px;
+}
+
+.error p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .tarjeta {
+    padding: 28px 22px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
